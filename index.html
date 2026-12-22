@@ -3,172 +3,470 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HabitRoot is an Android app for daily habits and focused work sessions, with a Strict Focus Mode that keeps distracting apps out of the way.">
+<meta name="theme-color" content="#0b0b0b">
 <title>HabitRoot – Build Better Habits. Grow Every Day.</title>
+<link rel="icon" type="image/png" href="public/assets/aistudio/habitrroticons_9050f433.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/main.js"></script>
 </head>
 <body>
 
-
- 
-<header class="top">
+<header class="top" data-hero-nav>
   <div class="bar">
     <a class="logo" href="#home">
       <img
-        src="assets/screenshots/Glossy Nature Growth Emblem.png"
+        src="public/assets/aistudio/habitrroticons_9050f433.png"
         alt="HabitRoot"
         class="logo-img"
       >
       <span>HabitRoot</span>
     </a>
 
-    <nav class="menu">
+    <nav class="menu" aria-label="Main navigation">
       <a class="on" href="#home">Home</a>
       <a href="#features">Features</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#faq">FAQ</a>
     </nav>
 
-    <button class="theme" id="theme" type="button"
-      aria-label="Switch between day and night mode"
-      title="Day / Night">
-      <span class="moon">
-        <img
-        src="assets/screenshots/moon.png"
-        alt="HabitRoot app screenshots showing Home, Focus Timer, Block Apps, Statistics, and Focus Settings"
-        class="shots-img"
-    >
-  </span>
-      <span class="sun">
-        <img
-        src="assets/screenshots/sun.png"
-        alt="HabitRoot app screenshots showing Home, Focus Timer, Block Apps, Statistics, and Focus Settings"
-        class="shots-img"
-    >
-        
-      </span>
-    </button>
-
-    <a class="btn sm" href="#cta">▶ Coming Soon</a>
+    <div class="bar-actions">
+      <button class="theme" id="theme" type="button"
+        aria-label="Switch between day and night mode"
+        aria-pressed="false"
+        title="Day / Night">
+        <span class="moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </span>
+        <span class="sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </span>
+      </button>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Get on Google Play</a>
+    </div>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="wrap hero-in">
-    <div class="hero-txt">
-      <span class="dash"></span>
-      <h1>Build Better<br>Habits.<br><em>Grow Every Day.</em></h1>
-      <p>HabitRoot is an Android app for daily habits and focused work sessions, with a Strict Focus Mode that keeps distracting apps out of the way.</p>
-      <div class="btns">
-        <a class="btn" href="#cta">▶ Coming Soon</a>
-        <a class="btn white" href="#features">See Features ↓</a>
+<main>
+  <!-- HERO (Pillo-style Deep Midnight Navy Split) -->
+  <section class="hero" id="home">
+    <div class="wrap hero-in">
+      <div class="hero-ph" aria-label="HabitRoot Home screen preview">
+        <img
+          src="public/assets/aistudio/image_5e4685a3.png"
+          alt="HabitRoot Home screen showing Focus Today, Start Focus button, Activity Map, Focus Days, Day Streak, and Tasks"
+          class="hero-shot"
+        >
       </div>
-      <small class="note">ⓘ Also known as DisciplineX. Not yet published on Google Play.</small>
+
+      <div class="hero-txt">
+        <div class="hero-kicker">Android Habit &amp; Focus Companion</div>
+        <h1>Build Better Habits. Grow Every Day.</h1>
+        <p class="hero-lead">HabitRoot is an Android app for daily habits and focused work sessions, with a Strict Focus Mode that keeps distracting apps out of the way.</p>
+        <div class="btns">
+          <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5 3.868v16.264c0 1.07 1.158 1.74 2.086 1.207l14.08-8.132c.927-.535.927-1.879 0-2.414L7.086 2.66C6.158 2.128 5 2.798 5 3.868z"></path>
+            </svg>
+            <span class="store-btn-copy">
+              <span class="store-btn-sub">GET IT ON</span>
+              <span class="store-btn-main">Google Play</span>
+            </span>
+          </a>
+          <a class="btn outline-light" href="#features">See Features</a>
+        </div>
+        <small class="note">Also known as DisciplineX. Now live on Google Play.</small>
+      </div>
     </div>
-    <div class="hero-ph">
-      <div class="phone dark big">
-        <div class="scr">
-          <div class="hi">Good Evening<br><b>Alex 🌱</b></div>
-          <div class="ring dk"><span>2h 0m<small>of 3h focus</small></span></div>
-          <div class="start">Start Focus Session</div>
-          <div class="tiles"><i>2<small>Focus</small></i><i>2h 0m<small>Time</small></i><i>2<small>Trees</small></i><i>0<small>Streak</small></i></div>
-          <div class="goal"><b>Today's Goals</b><span>Study DSA · 2/2</span></div>
+  </section>
+
+  <!-- TRUST BAR (Pillo-style Royal Blue Highlight Band) -->
+  <section class="trust-strip" aria-label="App highlights">
+    <div class="wrap trust-grid">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="20 6 9 17 4 12"></polyline>
+        </svg>
+        <span>100% Free to Use</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <span>Strict App Blocking</span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8M22 4v16"></path>
+        </svg>
+        <span>Works Fully Offline</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEY FEATURES (Pillo Alternating 2-Column Media Blocks) -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-center">
+        <h2>Key Features</h2>
+        <p>Simple, focused tools designed to help you build consistent daily routines and stay off distracting apps.</p>
+      </div>
+
+      <div class="feature-stack">
+        <!-- Feature 1 -->
+        <article class="feature-row">
+          <div class="feature-media tint-blue feature-media-poster">
+            <img
+              src="public/assets/aistudio/focusbatterscreen_0000_Block_app_18759ad8.png"
+              alt="Build Better Habits screen showing Study DSA, Learn a Language, Revise Notes, and Read a Book"
+              class="feature-poster-img"
+            >
+          </div>
+          <div class="feature-copy">
+            <span class="feature-index">01 · Daily Routines</span>
+            <h3>Build Habits</h3>
+            <p>Create and track your daily habits with a simple and clean interface.</p>
+          </div>
+        </article>
+
+        <!-- Feature 2 -->
+        <article class="feature-row reverse">
+          <div class="feature-media tint-periwinkle">
+            <img
+              src="public/assets/aistudio/Screenshot_20261205_224839_fa152243.png"
+              alt="HabitRoot Focus Timer screen showing a 59:49 countdown, growing plant ring, sound toggle, pause button, and focus lock"
+              class="feature-phone-img"
+            >
+          </div>
+          <div class="feature-copy">
+            <span class="feature-index">02 · Distraction Control</span>
+            <h3>Strict Focus Mode</h3>
+            <p>Block distracting apps and stay focused on what matters most.</p>
+          </div>
+        </article>
+
+        <!-- Feature 3 -->
+        <article class="feature-row">
+          <div class="feature-media tint-lavender">
+            <img
+              src="public/assets/aistudio/image_5e4685a3.png"
+              alt="HabitRoot Home screen showing Focus Today progress, Start Focus button, Activity Map calendar, Focus Days, and Day Streak"
+              class="feature-phone-img"
+            >
+          </div>
+          <div class="feature-copy">
+            <span class="feature-index">03 · Clear Insights</span>
+            <h3>Track Progress</h3>
+            <p>See your focus time, streaks and growth with detailed statistics.</p>
+          </div>
+        </article>
+
+        <!-- Feature 4 -->
+        <article class="feature-row reverse">
+          <div class="feature-media tint-blue">
+            <img
+              src="public/assets/aistudio/Screenshot_20261205_225456_dfa906f8.png"
+              alt="HabitRoot Your Garden screen showing 1250 XP, a full isometric forest, 31 active days, 31 trees grown, and tree collection"
+              class="feature-phone-img"
+            >
+          </div>
+          <div class="feature-copy">
+            <span class="feature-index">04 · Visual Motivation</span>
+            <h3>Grow Your Tree</h3>
+            <p>Stay consistent and grow your unique tree with every focus session.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENSHOTS -->
+  <section class="section section-soft" id="screenshots">
+    <div class="wrap">
+      <div class="section-center">
+        <h2>A closer look at HabitRoot</h2>
+        <p>Clean, simple and easy to use. Here are some screenshots from the app.</p>
+      </div>
+      <div class="shots-gallery">
+        <figure class="shot-item">
+          <img
+            src="public/assets/aistudio/image_5e4685a3.png"
+            alt="HabitRoot Home screen with Focus Today, Start Focus, and Activity Map"
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>Home</strong>
+            <span>Daily goals &amp; activity map</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-item">
+          <img
+            src="public/assets/aistudio/Screenshot_20261205_231316_344844b0.png"
+            alt="HabitRoot Habits screen showing Study and Deep Work habits"
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>Habits</strong>
+            <span>Organize &amp; check off routines</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-item">
+          <img
+            src="public/assets/aistudio/Screenshot_20261205_224839_fa152243.png"
+            alt="HabitRoot Focus Timer screen with countdown ring and ambient sound"
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>Focus Timer</strong>
+            <span>Deep work with sound &amp; lock</span>
+          </figcaption>
+        </figure>
+        <figure class="shot-item">
+          <img
+            src="public/assets/aistudio/Screenshot_20261205_225456_dfa906f8.png"
+            alt="HabitRoot Your Garden screen showing grown trees and XP"
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>Your Garden</strong>
+            <span>Grow trees &amp; earn XP</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (Pillo 3-Column Bento Cards) -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-center">
+        <h2>Start Your Journey in 3 Simple Steps</h2>
+        <p>Build habits, stay focused, and grow a better you.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="pillo-card">
+          <div class="pillo-card-media pillo-card-media-img m1">
+            <img
+              src="public/assets/aistudio/Screenshot_20261205_231316_344844b0.png"
+              alt="Habits list inside HabitRoot"
+              class="step-shot step-shot-habits"
+              loading="lazy"
+            >
+          </div>
+          <div class="pillo-card-body">
+            <span class="step-num">Step 01</span>
+            <h3>Create Your Habits</h3>
+            <p>Add your daily habits and set your goals.</p>
+          </div>
+        </article>
+
+        <article class="pillo-card">
+          <div class="pillo-card-media pillo-card-media-img m2">
+            <img
+              src="public/assets/aistudio/Screenshot_20261205_224839_fa152243.png"
+              alt="Focus session timer inside HabitRoot"
+              class="step-shot step-shot-focus"
+              loading="lazy"
+            >
+          </div>
+          <div class="pillo-card-body">
+            <span class="step-num">Step 02</span>
+            <h3>Focus Without Distractions</h3>
+            <p>Start a focus session and block distracting apps.</p>
+          </div>
+        </article>
+
+        <article class="pillo-card">
+          <div class="pillo-card-media pillo-card-media-img m3">
+            <img
+              src="public/assets/aistudio/Screenshot_20261205_225456_dfa906f8.png"
+              alt="Isometric forest garden progress inside HabitRoot"
+              class="step-shot step-shot-garden"
+              loading="lazy"
+            >
+          </div>
+          <div class="pillo-card-body">
+            <span class="step-num">Step 03</span>
+            <h3>Track Progress and Grow</h3>
+            <p>See your progress and grow your tree with every session.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="wrap cta-wrap" id="cta">
+    <div class="cta-box">
+      <div>
+        <h2>Small steps every day lead to big changes.</h2>
+        <p>HabitRoot helps you stay consistent and build a more focused, productive life.</p>
+        <div class="cta-actions">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Download on Google Play</a>
+        </div>
+        <small class="note">Also known as DisciplineX. Available now on Google Play.</small>
+      </div>
+      <div class="cta-emblem">
+        <div class="emblem-card">
+          <img
+            src="public/assets/aistudio/habitrroticons_9050f433.png"
+            alt="HabitRoot emblem"
+          >
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- FEATURES -->
-<section class="wrap feats" id="features">
-  <div class="feat"><span class="ico" style="background:#e3f3df">🍃</span><h3>Build Habits</h3><p>Create and track your daily habits with a simple and clean interface.</p></div>
-  <div class="feat"><span class="ico" style="background:#e9e8fb">🎯</span><h3>Strict Focus Mode</h3><p>Block distracting apps and stay focused on what matters most.</p></div>
-  <div class="feat"><span class="ico" style="background:#fdf0d2">📊</span><h3>Track Progress</h3><p>See your focus time, streaks and growth with detailed statistics.</p></div>
-  <div class="feat"><span class="ico" style="background:#fde4ee">🌱</span><h3>Grow Your Tree</h3><p>Stay consistent and grow your unique tree with every focus session.</p></div>
-</section>
+  <!-- FAQ -->
+  <section class="section section-soft" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="section-center">
+        <h2>Got Questions?</h2>
+        <p>Here are some common questions about HabitRoot.</p>
+      </div>
 
-<!-- SCREENSHOTS -->
-<section class="wrap" id="screenshots">
-  <div class="shots-box">
-    <small class="eyebrow">App Screenshots</small>
-    <h2>A closer look at HabitRoot</h2>
-    <p class="mut">Clean, simple and easy to use. Here are some screenshots from the app.</p>
-  <div class="shots">
-    <img
-        src="assets/screenshots/HabitRoot App Screenshots Showcase.png"
-        alt="HabitRoot app screenshots showing Home, Focus Timer, Block Apps, Statistics, and Focus Settings"
-        class="shots-img"
-    >
-</div>
-  </div>
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="wrap how">
-  <small class="eyebrow">How It Works</small>
-  <h2>Start Your Journey in 3 Simple Steps</h2>
-  <p class="mut">Build habits, stay focused, and grow a better you.</p>
-  <div class="steps">
-    <div class="step"><span class="n">1</span><h3>Create Your Habits</h3><p>Add your daily habits and set your goals.</p><div class="mini"><div class="it"><i style="background:#f5a623"></i>Read Books<em></em></div><div class="it"><i style="background:#f5a623"></i>Exercise<em></em></div></div></div>
-    <span class="arr">→</span>
-    <div class="step"><span class="n">2</span><h3>Focus Without Distractions</h3><p>Start a focus session and block distracting apps.</p><div class="mini c"><div class="ring sm"><span>25:00<small>Focus Time</small></span></div></div></div>
-    <span class="arr">→</span>
-    <div class="step"><span class="n">3</span><h3>Track Progress and Grow</h3><p>See your progress and grow your tree with every session.</p><div class="mini c"><div class="tree sm">🌳</div></div></div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="wrap" id="cta">
-  <div class="cta">
-    <span class="rock">
-      <img
-        src="assets/screenshots/Glossy Nature Growth Emblem.png"
-        alt="HabitRoot"
-        class="card_over"
-      >
-    </span>
-    <div class="cta-in">
-      <h2>Small steps every day<br>lead to big changes.</h2>
-      <p>HabitRoot helps you stay consistent and build a more focused, productive life.</p>
-      <a class="btn" href="#cta">▶ Coming Soon</a>
-      <small class="note">ⓘ Also known as DisciplineX. Not yet published on Google Play.</small>
+      <div class="qs">
+        <details>
+          <summary>Is HabitRoot free to use?</summary>
+          <p>Yes, HabitRoot is completely free. There are no in-app purchases or ads.</p>
+        </details>
+        <details>
+          <summary>Where can I download HabitRoot?</summary>
+          <p>HabitRoot is now live on Google Play. <a href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer" style="color: var(--accent-text); text-decoration: underline;">Download it on Google Play</a>.</p>
+        </details>
+        <details>
+          <summary>Does HabitRoot block all apps?</summary>
+          <p>No, only the apps you select for your focus sessions.</p>
+        </details>
+        <details>
+          <summary>Can I use HabitRoot offline?</summary>
+          <p>Yes, the app works fully offline.</p>
+        </details>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- FAQ -->
-<section class="wrap faq" id="faq">
-  <div>
-    <small class="eyebrow">FAQ</small>
-    <h2>Got Questions?</h2>
-    <p class="mut">Here are some common questions about HabitRoot.</p>
-  </div>
-  <div class="qs">
-    <details><summary>Is HabitRoot free to use?</summary><p>Yes, HabitRoot is completely free. There are no in-app purchases or ads.</p></details>
-    <details><summary>When will HabitRoot be available on Google Play?</summary><p>We're working on it. Stay tuned for updates!</p></details>
-    <details><summary>Does HabitRoot block all apps?</summary><p>No, only the apps you select for your focus sessions.</p></details>
-    <details><summary>Can I use HabitRoot offline?</summary><p>Yes, the app works fully offline.</p></details>
-  </div>
-</section>
+  <!-- DOWNLOAD QR SECTION (Pillo bottom download design) -->
+  <section class="section download-section" id="download">
+    <div class="wrap download-wrap">
+      <div class="download-icon">
+        <img
+          src="public/assets/aistudio/habitrroticons_9050f433.png"
+          alt="HabitRoot"
+          width="88"
+          height="88"
+          loading="lazy"
+        >
+      </div>
+      <h2 class="download-title">Download HabitRoot<br>Free Today!</h2>
+
+      <a
+        href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="download-qr-card"
+        aria-label="Scan the QR code or click to download HabitRoot on Google Play"
+      >
+        <span class="download-qr-frame">
+          <img
+            src="public/assets/aistudio/qr-code_a00a9e37.png"
+            alt="QR code to download HabitRoot on Google Play"
+            width="200"
+            height="200"
+            loading="lazy"
+          >
+        </span>
+        <span class="download-qr-caption">Scan the QR code<br>with your phone camera</span>
+      </a>
+
+      <div class="download-actions">
+        <a
+          class="store-btn download-store-btn"
+          href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M5 3.868v16.264c0 1.07 1.158 1.74 2.086 1.207l14.08-8.132c.927-.535.927-1.879 0-2.414L7.086 2.66C6.158 2.128 5 2.798 5 3.868z"></path>
+          </svg>
+          <span class="store-btn-copy">
+            <span class="store-btn-sub">GET IT FREE ON</span>
+            <span class="store-btn-main">Google Play</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="foot">
   <div class="wrap fgrid">
-    <div><a class="logo" href="#home"><span class="leaf">
-          <img
-        src="assets/screenshots/Glossy Nature Growth Emblem.png"
-        alt="HabitRoot"
-        class="logo-img"
-      >
-
-    </span>HabitRoot</a><p class="mut">Build better habits and grow every day.<br>A clean, simple and powerful Android app for a more focused life.</p></div>
-    <div><h5>Quick Links</h5><a href="#home">Home</a><a href="#features">Features</a><a href="#screenshots">Screenshots</a><a href="#faq">FAQ</a></div>
-    <div><h5>Legal</h5><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
-    <div><h5>Contact</h5><a href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a></div>
+    <div>
+      <a class="logo" href="#home">
+        <img
+          src="public/assets/aistudio/habitrroticons_9050f433.png"
+          alt="HabitRoot"
+          class="logo-img"
+        >
+        <span>HabitRoot</span>
+      </a>
+      <p>Build better habits and grow every day. A clean, simple and powerful Android app for a more focused life.</p>
+    </div>
+    <div>
+      <h5>Quick Links</h5>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div>
+      <h5>Legal</h5>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <a href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a>
+    </div>
   </div>
-  <div class="wrap copy"><span>© 2026 HabitRoot. All rights reserved.</span><span>Also known as DisciplineX. Not yet published on Google Play.</span></div>
+  <div class="wrap copy">
+    <span>© 2026 HabitRoot. All rights reserved.</span>
+    <span>Also known as DisciplineX. Live on <a href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer" style="color: var(--accent-text);">Google Play</a>.</span>
+  </div>
 </footer>
+
+<!-- STICKY QR WIDGET -->
+<div class="sticky-qr" data-sticky-qr>
+  <a
+    href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Scan QR code to download HabitRoot on Google Play"
+    class="sticky-qr-link"
+  >
+    <span class="sticky-qr-frame">
+      <img
+        src="public/assets/aistudio/qr-code_a00a9e37.png"
+        alt="QR code for HabitRoot on Google Play"
+        width="92"
+        height="92"
+        loading="lazy"
+        decoding="async"
+      >
+    </span>
+    <span class="sticky-qr-label" data-sticky-qr-label>Scan to get HabitRoot</span>
+  </a>
+</div>
 
 </body>
 </html>

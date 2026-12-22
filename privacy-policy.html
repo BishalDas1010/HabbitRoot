@@ -1,23 +1,29 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Read the HabitRoot Privacy Policy to understand how your information is processed, stored, and protected when using our Android habit tracker and focus timer.">
-<meta name="theme-color" content="#173f2b">
-<title>Privacy Policy – HabitRoot</title>
-<script src="js/main.js"></script>
-
+<meta name="description" content="Privacy Policy for Disipline (HabitRoot). Learn how our offline-first Android app handles local storage, Google AdMob, Android permissions, and your privacy rights.">
+<meta name="theme-color" content="#0b0b0b">
+<title>Privacy Policy – Disipline (HabitRoot)</title>
+<link rel="icon" type="image/png" href="public/assets/aistudio/habitrroticons_9050f433.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
 </head>
-
 <body>
 
-<header class="top">
+<header class="top is-scrolled">
   <div class="bar">
     <a class="logo" href="index.html#home">
-      <span class="leaf">🌿</span>HabitRoot
+      <img
+        src="public/assets/aistudio/habitrroticons_9050f433.png"
+        alt="HabitRoot"
+        class="logo-img"
+      >
+      <span>HabitRoot</span>
     </a>
 
     <nav class="menu" aria-label="Main navigation">
@@ -27,14 +33,25 @@
       <a href="index.html#faq">FAQ</a>
     </nav>
 
-    <button class="theme" id="theme" type="button"
-      aria-label="Switch between day and night mode"
-      title="Day / Night">
-      <span class="moon">🌙</span>
-      <span class="sun">☀️</span>
-    </button>
-
-    <a class="btn sm" href="index.html#cta">▶ Coming Soon</a>
+    <div class="bar-actions">
+      <button class="theme" id="theme" type="button"
+        aria-label="Switch between day and night mode"
+        aria-pressed="false"
+        title="Day / Night">
+        <span class="moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </span>
+        <span class="sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </span>
+      </button>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Get on Google Play</a>
+    </div>
   </div>
 </header>
 
@@ -42,363 +59,215 @@
 
   <nav class="toc" aria-label="Privacy Policy contents">
     <a href="#top">Privacy Policy</a>
-    <a href="#intro">Introduction</a>
-    <a href="#information">Information We Process</a>
-    <a href="#local">Local Storage</a>
-    <a href="#accessibility">Accessibility Service</a>
-    <a href="#permissions">Permissions</a>
-    <a href="#sharing">Data Sharing</a>
-    <a href="#third-party">Third-Party Services</a>
-    <a href="#internet">Internet Usage</a>
-    <a href="#retention">Retention and Deletion</a>
-    <a href="#security">Data Security</a>
-    <a href="#children">Children's Privacy</a>
-    <a href="#choices">Your Choices</a>
-    <a href="#changes">Policy Changes</a>
-    <a href="#contact">Contact Us</a>
+    <a href="#intro">1. Introduction</a>
+    <a href="#offline-first">2. Offline-First &amp; Local Storage</a>
+    <a href="#information">3. Information We Collect</a>
+    <a href="#permissions">4. Android Permissions</a>
+    <a href="#security">5. Data Security</a>
+    <a href="#children">6. Children's Privacy</a>
+    <a href="#data-safety">7. Data Safety Summary</a>
+    <a href="#changes">8. Changes to This Policy</a>
+    <a href="#contact">9. Contact Us</a>
   </nav>
 
   <article class="doc" id="top">
 
-    <h1>Privacy Policy</h1>
+    <h1>Privacy Policy for Disipline (HabitRoot)</h1>
 
-    <p><strong>Effective date:</strong> October 25, 2026</p>
-    <p><strong>Last updated:</strong> October 25, 2026</p>
-
-    <p>
-      This Privacy Policy explains how HabitRoot handles information when
-      you use our Android application. Please read it carefully before
-      using the app.
-    </p>
+    <div class="doc-meta">
+      <span><strong>Effective Date:</strong> May 20, 2024</span>
+      <span><strong>Last Updated:</strong> March 30, 2025</span>
+      <span><strong>Developer:</strong> BishalDas (<a class="in" href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a>)</span>
+      <span><strong>Application Name:</strong> Disipline (HabitRoot)</span>
+      <span><strong>Package Name:</strong> <code>com.example.disipline</code></span>
+    </div>
 
     <h2 id="intro">1. Introduction</h2>
-
     <p>
-      HabitRoot is a habit-building, productivity, and focus timer
-      application developed by Bishal Das, an independent developer.
-      The app helps users create habits, track progress, manage focus
-      sessions, and build consistent routines.
+      Welcome to <strong>Disipline (HabitRoot)</strong> ("we", "our", or "us"). We value your privacy and are committed to protecting your personal data. This Privacy Policy explains how our mobile application handles your information, what permissions are requested, how data is processed, and your privacy rights.
+    </p>
+    <p>
+      By downloading, installing, or using Disipline (HabitRoot), you agree to the collection and use of information in accordance with this Privacy Policy.
     </p>
 
+    <h2 id="offline-first">2. Core Privacy Philosophy: Offline-First &amp; Local Storage</h2>
     <p>
-      This policy describes the information the app may process, how
-      that information is stored, the purpose of Android permissions,
-      and the choices available to you.
+      Disipline (HabitRoot) is built on an <strong>offline-first architecture</strong>.
     </p>
-
-    <h2 id="information">2. Information We Process</h2>
-
-    <p>
-      Depending on the features you use, HabitRoot may process the
-      following information:
-    </p>
-
     <ul>
-      <li>Habit names, schedules, completion status, and progress.</li>
-      <li>Focus session durations, timestamps, and focus statistics.</li>
-      <li>Daily goals, streaks, virtual tree growth, and rewards.</li>
-      <li>App-blocking preferences configured for Strict Focus Mode.</li>
-      <li>Selected focus sounds, app settings, and reminder preferences.</li>
-      <li>
-        Information associated with permissions you grant, where
-        necessary for the relevant feature.
-      </li>
+      <li><strong>Local Storage:</strong> All your personal habits, focus session logs, goal progress, tree/garden achievements, XP history, custom preferences, and profile settings are stored <strong>100% locally on your device</strong> using local SQLite/Room databases and device preferences.</li>
+      <li><strong>No Developer Cloud Servers:</strong> We do <strong>NOT</strong> operate external user account servers, database servers, or cloud analytics to collect, store, upload, or sell your personal information or habit data.</li>
     </ul>
 
-    <p>
-      The app is intended to store its habit and focus information
-      locally on your device. However, the actual handling of data
-      depends on the app's implementation and installed libraries.
-      The developer must verify whether any information is transmitted
-      through network requests, SDKs, backups, or other services before
-      making definitive claims about data collection.
-    </p>
+    <h2 id="information">3. Information We Collect and Process</h2>
 
-    <p>
-      <strong>Authentication:</strong> If authentication is provided,
-      its implementation and any associated information must be
-      verified against the current app version.
-    </p>
-
-    <h2 id="local">3. Information Stored Locally on Your Device</h2>
-
-    <p>
-      HabitRoot is designed to keep habit records, focus history,
-      progress, settings, and app-blocking preferences on your device.
-      Local storage may use Android databases, DataStore, preferences,
-      or other app-specific storage mechanisms.
-    </p>
-
-    <p>
-      Local storage does not automatically mean that information can
-      never leave your device. Android backup settings, exported files,
-      network functionality, and third-party SDKs may affect how
-      information is handled. These mechanisms must be checked in the
-      actual implementation.
-    </p>
-
-    <h2 id="accessibility">4. Accessibility Service and Strict Focus Mode</h2>
-
-    <p>
-      HabitRoot's Strict Focus Mode may use Android's Accessibility
-      Service to detect when you open an application you have selected
-      for blocking. This helps HabitRoot respond when you attempt to
-      access a restricted application during an active focus session.
-    </p>
-
-    <p>
-      Depending on the implementation, the service may process
-      application names, package identifiers, or application-window
-      events on your device to identify whether an app should be
-      blocked. The exact information processed depends on the service's
-      source code and configuration.
-    </p>
-
-    <p>
-      Whether any Accessibility Service information is transmitted
-      outside your device has not been established by this policy.
-      This must be verified by reviewing the service implementation,
-      network requests, and third-party SDKs before publication.
-    </p>
-
-    <p>
-      Accessibility access is intended to support the app-blocking
-      feature. The developer must verify that the service does not
-      collect or transmit information for advertising, analytics, or
-      unrelated purposes before making that statement.
-    </p>
-
-    <p>
-      You can disable Accessibility access through your Android
-      device's Settings, under Accessibility or the installed
-      accessibility services section. The exact menu names vary by
-      device. Disabling access prevents features that depend on the
-      service from operating as intended, including Strict Focus Mode
-      app blocking.
-    </p>
-
-    <p>
-      HabitRoot must clearly explain the purpose of Accessibility access
-      before requesting it. This Privacy Policy does not replace any
-      prominent disclosure or consent required by Google Play or
-      Android.
-    </p>
-
-    <h2 id="permissions">5. Android Permissions</h2>
-
-    <p>
-      Depending on the permissions declared and requested by the
-      installed version, HabitRoot may use Android permissions for
-      these purposes:
-    </p>
-
+    <h3>A. Information Stored Locally on Your Device</h3>
     <ul>
-      <li>
-        <strong>Accessibility Service:</strong> Supports app detection
-        and blocking in Strict Focus Mode, if enabled.
-      </li>
-      <li>
-        <strong>Notifications:</strong> May display habit reminders
-        or focus-session notifications, if implemented and permitted.
-      </li>
-      <li>
-        <strong>Usage Access:</strong> May help identify application
-        usage if the feature is implemented and this access is requested.
-      </li>
-      <li>
-        <strong>Internet access:</strong> May support network-dependent
-        features or libraries, if present in the app.
-      </li>
+      <li><strong>Habit &amp; Focus Data:</strong> Habit names, completion logs, target frequencies, focus session durations, timer history, and streak stats.</li>
+      <li><strong>Gamification Data:</strong> Forest/garden growth, virtual tree levels, XP earned, unlocked themes, and virtual currency/wages balance.</li>
+      <li><strong>Profile Data:</strong> Local display name, selected avatar icon, sound preferences, and chosen app language.</li>
+      <li><strong>Blocker Settings:</strong> Selected list of blocked applications, Instagram Reels blocking toggle, and daily app usage limits.</li>
     </ul>
 
+    <h3>B. Information Processed by Third-Party Services</h3>
     <p>
-      These are explanations of possible uses, not confirmation that
-      every permission is present in HabitRoot. The final policy must
-      match the actual AndroidManifest.xml, runtime permission
-      requests, and source code.
+      While we do not collect personal data on developer servers, our app integrates third-party services that may collect information automatically:
     </p>
 
-    <h2 id="sharing">6. Data Sharing and Disclosure</h2>
-
+    <h4>1. Google AdMob (Advertising)</h4>
     <p>
-      HabitRoot is intended to process ordinary habit and focus records
-      locally rather than send them to the developer. However, this
-      must be confirmed by auditing network requests, SDKs, backup
-      behavior, and any backend services.
+      We use <strong>Google AdMob</strong> to display banner advertisements within the app. Google AdMob may collect and process information such as:
     </p>
-
-    <p>
-      Do not assume that no information is shared until these checks
-      are complete. If the app shares information with service
-      providers or other parties, this policy must identify the
-      relevant categories of information, recipients, and purposes.
-    </p>
-
-    <p>
-      Any legally required disclosure must be handled in accordance
-      with applicable law.
-    </p>
-
-    <h2 id="third-party">7. Third-Party Libraries and SDKs</h2>
-
-    <p>
-      HabitRoot may include third-party libraries to support Android
-      functionality. Their presence and behavior must be verified
-      from the project's Gradle dependencies and the final app build.
-    </p>
-
-    <p>
-      If libraries for analytics, crash reporting, advertising,
-      authentication, or cloud storage are included, their data
-      practices must be reviewed and accurately disclosed here and
-      in the Google Play Data Safety form where applicable.
-    </p>
-
-    <h2 id="internet">8. Internet and Network Usage</h2>
-
-    <p>
-      Whether HabitRoot makes network requests depends on its
-      permissions, code, and dependencies. The presence of the
-      Android INTERNET permission alone does not prove that personal
-      information is transmitted, and its absence from a manifest
-      alone is not a substitute for reviewing the complete app
-      configuration.
-    </p>
-
-    <p>
-      Before publication, the developer must verify whether the app
-      communicates with any server, API, or external service and
-      document the information transmitted and the purpose of each
-      connection.
-    </p>
-
-    <h2 id="retention">9. Data Retention and Deletion</h2>
-
-    <p>
-      Locally stored information generally remains on your device
-      until it is deleted by you, removed by the app, or cleared
-      through Android settings. The exact behavior depends on the
-      storage implementation.
-    </p>
-
-    <p>
-      You may be able to delete individual records or reset app data
-      through available in-app controls. Uninstalling the app or
-      clearing its storage generally removes local app data, but
-      exported files and device backups may remain.
-    </p>
-
-    <p>
-      The developer must verify all deletion controls and any server-side
-      retention or account-deletion requirements if accounts or remote
-      services exist.
-    </p>
-
-    <h2 id="security">10. Data Security</h2>
-
-    <p>
-      HabitRoot relies on the app's storage implementation and Android's
-      security features to protect information on the device. No method
-      of storage or electronic transmission can be guaranteed to be
-      completely secure.
-    </p>
-
-    <p>
-      Users should protect their devices with appropriate screen locks
-      and keep Android and HabitRoot updated. Any claims about
-      encryption or additional security safeguards must be confirmed
-      against the actual implementation.
-    </p>
-
-    <h2 id="children">11. Children's Privacy</h2>
-
-    <p>
-      HabitRoot is not intended to collect personal information from
-      children through an undisclosed process. The developer must
-      determine the app's intended age group and applicable legal
-      requirements before publication.
-    </p>
-
-    <p>
-      If the app is directed to children or is made available to
-      audiences covered by additional child-safety requirements,
-      appropriate disclosures and safeguards must be implemented.
-    </p>
-
-    <h2 id="choices">12. Your Choices and Permission Controls</h2>
-
-    <p>You can manage your use of HabitRoot by:</p>
-
     <ul>
-      <li>Editing or deleting habit and focus records using available app controls.</li>
-      <li>Disabling notifications through Android settings.</li>
-      <li>Revoking Accessibility access to stop the service-dependent blocking feature.</li>
-      <li>Revoking other optional permissions through Android settings.</li>
-      <li>Clearing HabitRoot's storage or uninstalling the app.</li>
+      <li>Device Advertising ID (AAID)</li>
+      <li>IP address (used for general location estimation)</li>
+      <li>Device model, operating system version, and system language</li>
+      <li>Ad interaction data, crash logs, and performance diagnostics</li>
+    </ul>
+    <p>
+      Google uses this information to deliver, personalize, and measure advertisements and prevent fraud. For more details, please review:
+    </p>
+    <ul>
+      <li><a class="in" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms</a></li>
+      <li><a class="in" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
     </ul>
 
+    <h2 id="permissions">4. Android Permissions &amp; Prominent Disclosures</h2>
     <p>
-      Available controls may vary by app version. Disabling a permission
-      may prevent the associated feature from working correctly.
+      Disipline (HabitRoot) requests specific Android system permissions to deliver core productivity and app-blocking functionalities. Below is a detailed explanation of why each permission is required:
     </p>
 
-    <h2 id="changes">13. Changes to This Privacy Policy</h2>
-
-    <p>
-      This policy may be updated when HabitRoot's features, permissions,
-      dependencies, or data practices change. The effective date and
-      last-updated date at the beginning of this page indicate when
-      the current version took effect.
-    </p>
-
-    <p>
-      Please review this page periodically. If a change requires
-      additional notice or consent, the developer will provide it
-      as required by applicable law and platform policies.
-    </p>
-
-    <h2 id="contact">14. Contact Us</h2>
-
-    <p>
-      If you have questions about this Privacy Policy or HabitRoot's
-      privacy practices, contact the developer:
-    </p>
-
+    <h3>A. Accessibility Service (<code>android.permission.BIND_ACCESSIBILITY_SERVICE</code>)</h3>
     <ul>
-      <li><strong>App:</strong> HabitRoot</li>
-      <li><strong>Developer:</strong> Bishal Das</li>
-      <li><strong>Email:</strong>
-        <a class="in" href="mailto:bishal.apps.dev@gmail.com">
-          bishal.apps.dev@gmail.com
-</a>
-      </li>
+      <li><strong>Purpose:</strong> Used strictly for detecting and blocking short video content (such as Instagram Reels and YouTube Shorts) in real-time when enabled by the user to prevent unwanted doomscrolling.</li>
+    </ul>
+    <div class="doc-disclosure">
+      <p><strong>Prominent Disclosure:</strong></p>
+      <ul>
+        <li>The Accessibility Service scans only on-screen window titles and active view structures of targeted social media applications to detect short video interfaces.</li>
+        <li><strong>Data Privacy Guarantee:</strong> We <strong>do NOT</strong> read, collect, record, store, or transmit typed keystrokes, text inputs, messages, passwords, financial info, contacts, or personal content.</li>
+        <li>Using Accessibility Service is strictly opt-in and can be enabled or disabled at any time in Android Accessibility Settings.</li>
+      </ul>
+    </div>
+
+    <h3>B. Package Usage Stats (<code>android.permission.PACKAGE_USAGE_STATS</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Allows the app to detect which application is currently running in the foreground to enforce user-configured daily application limits and active focus session blocks.</li>
+      <li><strong>Data Privacy:</strong> Usage statistics are evaluated entirely on your device and are never sent to external servers.</li>
     </ul>
 
+    <h3>C. Display Over Other Apps (<code>android.permission.SYSTEM_ALERT_WINDOW</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Displays full-screen or overlay block screens over restricted applications or Reels when a user-defined limit or focus session is active.</li>
+    </ul>
+
+    <h3>D. Exact Alarms &amp; Reminders (<code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Schedules precise, timely alarms and notifications for habit reminders and focus timers.</li>
+    </ul>
+
+    <h3>E. Post Notifications (<code>android.permission.POST_NOTIFICATIONS</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Sends local push notifications for scheduled habit reminders, active focus session countdowns, and daily goals on Android 13+.</li>
+    </ul>
+
+    <h3>F. Foreground Services (<code>FOREGROUND_SERVICE</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Ensures continuous, reliable operation of active focus timers, habit alarms, ambient audio playback, and background app-blocking services without being terminated by system memory managers.</li>
+    </ul>
+
+    <h3>G. Do Not Disturb Policy Access (<code>android.permission.ACCESS_NOTIFICATION_POLICY</code>)</h3>
+    <ul>
+      <li><strong>Purpose:</strong> Optionally toggles Do Not Disturb mode during active focus sessions to silence external distractions.</li>
+    </ul>
+
+    <h2 id="security">5. Data Security</h2>
     <p>
-      Replace the email placeholder with an active support email
-      before publishing this page.
+      Because all personal productivity data remains on your physical device, your data security primarily relies on your device's security controls (screen locks, encryption, and device access). We recommend maintaining a secure device passcode or biometric lock.
     </p>
+
+    <h2 id="children">6. Children's Privacy</h2>
+    <p>
+      Disipline (HabitRoot) does not knowingly target, solicit, or collect data from children under the age of 13. If you believe a child has provided personal information through a third-party service integrated into our app, please contact us at <a class="in" href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a> so we can assist.
+    </p>
+
+    <h2 id="data-safety">7. Data Safety Summary (Google Play Store Compliance)</h2>
+    <div class="doc-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Collected by App?</th>
+            <th>Shared with 3rd Parties?</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personal Info (Name, Email)</td>
+            <td>No (Stored locally only)</td>
+            <td>No</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Habit &amp; Focus Records</td>
+            <td>Local device only</td>
+            <td>No</td>
+            <td>Core App Functionality</td>
+          </tr>
+          <tr>
+            <td>App Usage / Accessibility</td>
+            <td>Processed locally only</td>
+            <td>No</td>
+            <td>App Blocking &amp; Shorts Blocker</td>
+          </tr>
+          <tr>
+            <td>Device IDs &amp; Ad Data</td>
+            <td>Yes (via Google AdMob)</td>
+            <td>Yes (Google AdMob)</td>
+            <td>Advertising &amp; Analytics</td>
+          </tr>
+          <tr>
+            <td>Financial / Payment Data</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Exempt from blocker</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="changes">8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated <strong>Effective Date</strong>. We encourage you to review this Privacy Policy periodically.
+    </p>
+
+    <h2 id="contact">9. Contact Us</h2>
+    <p>
+      If you have any questions, suggestions, or concerns regarding this Privacy Policy or your privacy while using Disipline (HabitRoot), please contact us:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> BishalDas</li>
+      <li><strong>Email:</strong> <a class="in" href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a></li>
+      <li><strong>Website:</strong> <a class="in" href="https://bishaldas1010.github.io/HabbitRoot/" target="_blank" rel="noopener noreferrer">https://bishaldas1010.github.io/HabbitRoot/</a></li>
+      <li><strong>Privacy Policy URL:</strong> <a class="in" href="https://bishaldas1010.github.io/HabbitRoot/privacy-policy.html" target="_blank" rel="noopener noreferrer">https://bishaldas1010.github.io/HabbitRoot/privacy-policy.html</a></li>
+    </ul>
 
   </article>
 </main>
 
 <footer class="foot">
   <div class="wrap fgrid">
-
     <div>
       <a class="logo" href="index.html#home">
-        <span class="leaf">
-           <img
-        src="assets/screenshots/Glossy Nature Growth Emblem.png"
-        alt="HabitRoot"
-        class="card_over"
-      >
-        </span>HabitRoot
+        <img
+          src="public/assets/aistudio/habitrroticons_9050f433.png"
+          alt="HabitRoot"
+          class="logo-img"
+        >
+        <span>HabitRoot</span>
       </a>
-      <p class="mut">
-        Build better habits and grow every day.<br>
-        A simple Android app for a more focused life.
-      </p>
+      <p>Build better habits and grow every day. A simple Android app for a more focused life.</p>
     </div>
 
     <div>
@@ -415,25 +284,40 @@
       <a href="terms.html">Terms of Service</a>
     </div>
 
-   <div>
-  <h5>Contact</h5>
-
-<li>
-  <strong>Email:</strong>
-  <a class="in" href="mailto:bishal.apps.dev@gmail.com">
-    bishal.apps.dev@gmail.com
-  </a>
-</li>
-
-</div>
-
+    <div>
+      <h5>Contact</h5>
+      <a href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a>
+    </div>
   </div>
 
   <div class="wrap copy">
     <span>© 2026 HabitRoot. All rights reserved.</span>
-    <span>Developed by Bishal Das.</span>
+    <span>Developed by BishalDas.</span>
   </div>
 </footer>
+
+<!-- STICKY QR WIDGET -->
+<div class="sticky-qr" data-sticky-qr>
+  <a
+    href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Scan QR code to download HabitRoot on Google Play"
+    class="sticky-qr-link"
+  >
+    <span class="sticky-qr-frame">
+      <img
+        src="public/assets/aistudio/qr-code_a00a9e37.png"
+        alt="QR code for HabitRoot on Google Play"
+        width="92"
+        height="92"
+        loading="lazy"
+        decoding="async"
+      >
+    </span>
+    <span class="sticky-qr-label" data-sticky-qr-label>Scan to get HabitRoot</span>
+  </a>
+</div>
 
 </body>
 </html>

@@ -3,20 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Read the HabitRoot Terms & Conditions to understand the simple rules for using our Android habit tracker and focus timer for studying.">
-<meta name="theme-color" content="#173f2b">
-<title>Terms &amp; Conditions – HabitRoot</title>
-<script src="js/main.js"></script>
-
+<meta name="description" content="Terms and Conditions for Disipline (HabitRoot). Review the agreement, app blocker emergency exemptions, intellectual property, AdMob ads, and liability terms.">
+<meta name="theme-color" content="#0b0b0b">
+<title>Terms and Conditions – Disipline (HabitRoot)</title>
+<link rel="icon" type="image/png" href="public/assets/aistudio/habitrroticons_9050f433.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script src="js/main.js"></script>
 </head>
-
 <body>
 
-<header class="top">
+<header class="top is-scrolled">
   <div class="bar">
     <a class="logo" href="index.html#home">
-      <span class="leaf">🌿</span>HabitRoot
+      <img
+        src="public/assets/aistudio/habitrroticons_9050f433.png"
+        alt="HabitRoot"
+        class="logo-img"
+      >
+      <span>HabitRoot</span>
     </a>
 
     <nav class="menu" aria-label="Main navigation">
@@ -26,14 +33,25 @@
       <a href="index.html#faq">FAQ</a>
     </nav>
 
-    <button class="theme" id="theme" type="button"
-      aria-label="Switch between day and night mode"
-      title="Day / Night">
-      <span class="moon">🌙</span>
-      <span class="sun">☀️</span>
-    </button>
-
-    <a class="btn sm" href="index.html#cta">▶ Coming Soon</a>
+    <div class="bar-actions">
+      <button class="theme" id="theme" type="button"
+        aria-label="Switch between day and night mode"
+        aria-pressed="false"
+        title="Day / Night">
+        <span class="moon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </span>
+        <span class="sun" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </span>
+      </button>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Get on Google Play</a>
+    </div>
   </div>
 </header>
 
@@ -41,229 +59,140 @@
 
   <nav class="toc" aria-label="Terms and Conditions contents">
     <a href="#top">Terms &amp; Conditions</a>
-    <a href="#about">What HabitRoot Is</a>
-    <a href="#who">Who It’s For</a>
-    <a href="#fair-use">Using the App Fairly</a>
-    <a href="#permissions">Permissions and App Blocking</a>
-    <a href="#focus">Focus Sessions and Progress</a>
-    <a href="#privacy">Your Data and Privacy</a>
-    <a href="#ownership">Ownership</a>
-    <a href="#third-party">Third-Party Services</a>
-    <a href="#disclaimer">Please Note</a>
-    <a href="#updates">Updates and Availability</a>
-    <a href="#ending">Ending Your Use</a>
-    <a href="#changes">Changes to These Terms</a>
-    <a href="#contact">Contact Us</a>
+    <a href="#agreement">1. Agreement to Terms</a>
+    <a href="#service">2. Description of Service</a>
+    <a href="#blocker">3. App Blocker &amp; Exemptions</a>
+    <a href="#license">4. License &amp; IP</a>
+    <a href="#ads">5. Third-Party Services &amp; Ads</a>
+    <a href="#permissions">6. Permissions &amp; Requirements</a>
+    <a href="#warranties">7. Disclaimer of Warranties</a>
+    <a href="#liability">8. Limitation of Liability</a>
+    <a href="#termination">9. Termination</a>
+    <a href="#governing-law">10. Governing Law</a>
+    <a href="#changes">11. Changes to Terms</a>
+    <a href="#contact">12. Contact Information</a>
   </nav>
 
   <article class="doc" id="top">
 
-    <h1>Terms &amp; Conditions</h1>
+    <h1>Terms and Conditions for Disipline (HabitRoot)</h1>
 
-    <p><strong>Effective date:</strong> October 27, 2026</p>
-    <p><strong>Last updated:</strong> October 27, 2026</p>
+    <div class="doc-meta">
+      <span><strong>Effective Date:</strong> May 20, 2024</span>
+      <span><strong>Last Updated:</strong> March 30, 2025</span>
+      <span><strong>Developer:</strong> BishalDas (<a class="in" href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a>)</span>
+      <span><strong>Application Name:</strong> Disipline (HabitRoot)</span>
+      <span><strong>Package Name:</strong> <code>com.example.disipline</code></span>
+    </div>
 
+    <h2 id="agreement">1. Agreement to Terms</h2>
     <p>
-      Welcome to HabitRoot! These Terms explain the simple ground rules
-      for using our Android app. By downloading, installing, or using
-      HabitRoot, you agree to them. If you don’t agree, please don’t
-      use the app.
+      By downloading, installing, accessing, or using the <strong>Disipline (HabitRoot)</strong> mobile application ("App"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree with any part of these Terms, you must not install or use the App.
     </p>
 
-    <h2 id="about">1. What HabitRoot Is</h2>
-
+    <h2 id="service">2. Description of Service</h2>
     <p>
-      HabitRoot is a habit-building and focus app made by Bishal Das,
-      an independent developer. It’s designed for anyone who wants to
-      study better, stay focused, and build consistent daily routines.
-      You can create habits, run focus sessions, track your goals, and
-      watch a virtual tree grow as you stay consistent.
+      Disipline (HabitRoot) is a personal productivity, habit tracking, focus timer, and distraction management application designed for Android devices. Features include:
     </p>
-
-    <p>
-      Features include habit tracking, focus timers, focus sounds, and
-      app blocking to keep distractions away while you study or work.
-      The app will keep improving, so features may change over time.
-    </p>
-
-    <h2 id="who">2. Who It’s For</h2>
-
-    <p>
-      HabitRoot is for students, learners, and anyone who wants to
-      build better habits and concentrate on what matters. If you’re
-      under 18, please ask a parent or guardian before using the app.
-    </p>
-
-    <h2 id="fair-use">3. Using the App Fairly</h2>
-
-    <p>HabitRoot is made for your personal focus and habit-building. Please don’t:</p>
-
     <ul>
-      <li>Try to break, hack, or disrupt the app or its security.</li>
-      <li>Reverse-engineer, copy, or modify the app.</li>
-      <li>Share unauthorized copies or sell the app.</li>
-      <li>Use it in a way that harms or bothers other people.</li>
+      <li>Habit creation, completion logging, and streak tracking.</li>
+      <li>Focus sessions with customizable Pomodoro timers and background ambient sounds.</li>
+      <li>App usage limit enforcement and short video (e.g. Instagram Reels) blocking.</li>
+      <li>Virtual island/forest gamification (XP growth, level progression, and tree shop).</li>
+      <li>Home screen widget for quick access.</li>
     </ul>
 
-    <h2 id="permissions">4. Permissions and App Blocking</h2>
+    <h2 id="blocker">3. App Blocker &amp; Emergency Exemption Disclaimer</h2>
+    <ol>
+      <li><strong>User Responsibility:</strong> You are solely responsible for configuring blocked applications, app usage limits, and focus session schedules.</li>
+      <li><strong>Emergency Calls Exemption:</strong> The App includes built-in safeguards to exempt system phone dialers, emergency services, system UI, and major payment applications (e.g., GPay, Paytm, PhonePe, BHIM) from blocking rules.</li>
+      <li><strong>Important Safety Disclaimer:</strong> Disipline (HabitRoot) is intended strictly as a self-discipline tool. You should <strong>NOT</strong> rely on the App as a life safety system or sole access restriction tool in urgent or critical emergency situations. We are not liable for any consequences resulting from restricted device access.</li>
+    </ol>
 
-    <p>
-      Some features, like Strict Focus Mode, need special Android
-      permissions such as Accessibility access or Usage Access. These
-      are used to detect and block the apps you choose to avoid during
-      focus sessions, like social media or games while you study.
-    </p>
-
-    <p>You’re always in control:</p>
-
+    <h2 id="license">4. User Grant of License &amp; Intellectual Property</h2>
     <ul>
-      <li>You decide whether to grant a permission.</li>
-      <li>You can turn it off anytime in your Android Settings.</li>
-      <li>If you turn it off, features that depend on it (like app blocking) will stop working.</li>
+      <li><strong>License:</strong> We grant you a limited, non-exclusive, non-transferable, revocable license to download and use the App for personal, non-commercial purposes on your Android device.</li>
+      <li><strong>Intellectual Property:</strong> All rights, titles, and interests in and to the App — including but not limited to graphics, 3D tree models, UI design, Rive animations, logos, source code, and sound assets — belong exclusively to <strong>BishalDas</strong>. You may not copy, decompile, reverse-engineer, modify, or distribute any part of the App without explicit prior written authorization.</li>
     </ul>
 
+    <h2 id="ads">5. Third-Party Services and Advertisements</h2>
     <p>
-      App blocking is a helper, not a guarantee. It may not work
-      perfectly on every phone, because Android updates, battery-saving
-      modes, and manufacturer settings can interfere. Please don’t rely
-      on HabitRoot as your only way to stay away from distracting apps
-      or to handle important tasks.
+      The App integrates <strong>Google AdMob</strong> to display banner advertisements.
     </p>
-
-    <h2 id="focus">5. Focus Sessions and Progress</h2>
-
-    <p>
-      HabitRoot records things like your habits, focus times, streaks,
-      and goals so it can show your progress. You’re in charge of
-      choosing habits and session lengths that work for you.
-    </p>
-
-    <p>
-      Your stats, streaks, and tree growth reflect the activity the app
-      recorded. They’re there to keep you motivated, not to promise any
-      particular result, such as better grades. Only sessions the app
-      counts as completed will count toward your progress.
-    </p>
-
-    <h2 id="privacy">6. Your Data and Privacy</h2>
-
-    <p>
-      Your privacy matters. How the app handles information is explained
-      in our <a class="in" href="privacy-policy.html">Privacy Policy</a>,
-      so please read it alongside these Terms.
-    </p>
-
-    <p>
-      HabitRoot stores your habit and focus information on your device.
-      That means uninstalling the app, clearing its storage, or
-      resetting your phone may permanently erase your progress. Keeping
-      your device secure and backed up is up to you.
-    </p>
-
-    <h2 id="ownership">7. Ownership</h2>
-
-    <p>
-      HabitRoot, including its name, branding, design, graphics, and
-      software, belongs to the developer. You’re welcome to use the app
-      for your own personal focus and habits, but please don’t copy,
-      redistribute, sell, or use it or its content commercially without
-      permission.
-    </p>
-
-    <p>
-      Any third-party content or software in the app may have its own
-      terms.
-    </p>
-
-    <h2 id="third-party">8. Third-Party Services</h2>
-
-    <p>
-      HabitRoot may rely on third-party libraries or Android system
-      features. These have their own terms and policies, and we don’t
-      control how they work.
-    </p>
-
-    <h2 id="disclaimer">9. Please Note</h2>
-
-    <p>
-      HabitRoot is a productivity tool, not a substitute for
-      professional medical, psychological, or other expert advice. We
-      can’t promise that it will improve your productivity, grades, or
-      help you form any particular habit. The results depend on you.
-    </p>
-
-    <p>
-      The app is provided “as available.” We do our best to keep it
-      working well, but we’re not responsible for indirect losses that
-      come from using it or not being able to use it, such as lost
-      progress or missed study time.
-    </p>
-
-    <h2 id="updates">10. Updates and Availability</h2>
-
-    <p>
-      We may update, change, pause, or discontinue features to improve
-      security, compatibility, or the overall experience. We can’t
-      promise the app will run without interruption or errors on every
-      device.
-    </p>
-
-    <h2 id="ending">11. Ending Your Use</h2>
-
-    <p>
-      You can stop using HabitRoot anytime by uninstalling it. We may
-      limit or end access to certain features if it’s necessary for
-      security, maintenance, or to prevent misuse.
-    </p>
-
-    <h2 id="changes">12. Changes to These Terms</h2>
-
-    <p>
-      We may update these Terms from time to time. When we do, we’ll
-      change the “Last updated” date at the top of this page. If you
-      keep using the app after the changes, it means you accept the
-      updated Terms.
-    </p>
-
-    <h2 id="contact">13. Contact Us</h2>
-
-    <p>Questions about these Terms? Reach out anytime:</p>
-
     <ul>
-      <li><strong>App:</strong> HabitRoot</li>
-      <li><strong>Developer:</strong> Bishal Das</li>
-      <li><strong>Email:</strong>
-        <a class="in" href="mailto:bishal.apps.dev@gmail.com">
-          bishal.apps.dev@gmail.com
-        </a>
-      </li>
+      <li>By using the App, you acknowledge that third-party advertisements may be presented.</li>
+      <li>Interactions with third-party advertisers are solely between you and the third party. We are not responsible for the content, privacy policies, or practices of third-party advertisers or services.</li>
     </ul>
 
+    <h2 id="permissions">6. Permissions &amp; System Requirements</h2>
     <p>
-      By using HabitRoot, you confirm that you’ve read and agree to
-      these Terms.
+      To utilize features such as App Blocking, Reels Blocking, Exact Alarms, and Notifications, you must grant the relevant Android system permissions (e.g., Usage Access, Accessibility Service, System Alert Window).
     </p>
+    <ul>
+      <li>You retain full control to grant or revoke permissions at any time via Android device settings.</li>
+      <li>Revoking permissions may render certain features (e.g., automated app blocking) unavailable.</li>
+    </ul>
+
+    <h2 id="warranties">7. Disclaimer of Warranties</h2>
+    <p>
+      THE APP IS PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT.
+    </p>
+    <p>
+      WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, TIMELY, OR ENTIRELY SECURE, OR THAT ANY DEFECTS WILL BE CORRECTED.
+    </p>
+
+    <h2 id="liability">8. Limitation of Liability</h2>
+    <p>
+      TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOPER (BISHALDAS) BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES RESULTING FROM:
+    </p>
+    <ul>
+      <li>YOUR USE OR INABILITY TO USE THE APP.</li>
+      <li>ANY UNINTENDED BLOCKING OR RESTRICTION OF DEVICE ACCESS.</li>
+      <li>ANY UNAUTHORIZED ACCESS TO OR ALTERATION OF YOUR DATA.</li>
+      <li>ANY THIRD-PARTY CONDUCT OR CONTENT DISPLAYED THROUGH THE APP.</li>
+    </ul>
+
+    <h2 id="termination">9. Termination</h2>
+    <p>
+      We reserve the right to modify, suspend, or discontinue the App (or any portion thereof) at any time, with or without notice. You may terminate your agreement with these Terms at any time by uninstalling the App and removing all copies from your device.
+    </p>
+
+    <h2 id="governing-law">10. Governing Law</h2>
+    <p>
+      These Terms shall be governed by and construed in accordance with applicable laws, without regard to conflict of law principles.
+    </p>
+
+    <h2 id="changes">11. Changes to Terms</h2>
+    <p>
+      We reserve the right to update or modify these Terms at any time. Changes will take effect immediately upon posting the updated Terms on our website or within the App. Your continued use of the App following any changes constitutes acceptance of the new Terms.
+    </p>
+
+    <h2 id="contact">12. Contact Information</h2>
+    <p>
+      If you have any questions or concerns regarding these Terms and Conditions, please contact:
+    </p>
+    <ul>
+      <li><strong>Developer:</strong> BishalDas</li>
+      <li><strong>Email:</strong> <a class="in" href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a></li>
+      <li><strong>Website:</strong> <a class="in" href="https://bishaldas1010.github.io/HabbitRoot/" target="_blank" rel="noopener noreferrer">https://bishaldas1010.github.io/HabbitRoot/</a></li>
+      <li><strong>Terms of Service URL:</strong> <a class="in" href="https://bishaldas1010.github.io/HabbitRoot/terms.html" target="_blank" rel="noopener noreferrer">https://bishaldas1010.github.io/HabbitRoot/terms.html</a></li>
+    </ul>
 
   </article>
 </main>
 
 <footer class="foot">
   <div class="wrap fgrid">
-
     <div>
       <a class="logo" href="index.html#home">
-        <span class="leaf">
-          <img
-            src="assets/screenshots/Glossy Nature Growth Emblem.png"
-            alt="HabitRoot"
-            class="card_over"
-          >
-        </span>HabitRoot
+        <img
+          src="public/assets/aistudio/habitrroticons_9050f433.png"
+          alt="HabitRoot"
+          class="logo-img"
+        >
+        <span>HabitRoot</span>
       </a>
-      <p class="mut">
-        Build better habits and grow every day.<br>
-        A simple Android app for a more focused life.
-      </p>
+      <p>Build better habits and grow every day. A simple Android app for a more focused life.</p>
     </div>
 
     <div>
@@ -282,21 +211,38 @@
 
     <div>
       <h5>Contact</h5>
-      <p class="mut">
-        <strong>Email:</strong>
-        <a class="in" href="mailto:bishal.apps.dev@gmail.com">
-          bishal.apps.dev@gmail.com
-        </a>
-      </p>
+      <a href="mailto:bishal.apps.dev@gmail.com">bishal.apps.dev@gmail.com</a>
     </div>
-
   </div>
 
   <div class="wrap copy">
     <span>© 2026 HabitRoot. All rights reserved.</span>
-    <span>Developed by Bishal Das.</span>
+    <span>Developed by BishalDas.</span>
   </div>
 </footer>
+
+<!-- STICKY QR WIDGET -->
+<div class="sticky-qr" data-sticky-qr>
+  <a
+    href="https://play.google.com/store/apps/details?id=com.habitroot.app&amp;pcampaignid=web_share"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Scan QR code to download HabitRoot on Google Play"
+    class="sticky-qr-link"
+  >
+    <span class="sticky-qr-frame">
+      <img
+        src="public/assets/aistudio/qr-code_a00a9e37.png"
+        alt="QR code for HabitRoot on Google Play"
+        width="92"
+        height="92"
+        loading="lazy"
+        decoding="async"
+      >
+    </span>
+    <span class="sticky-qr-label" data-sticky-qr-label>Scan to get HabitRoot</span>
+  </a>
+</div>
 
 </body>
 </html>
